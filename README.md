@@ -1,6 +1,6 @@
 # 빛결 (Bitgyeol)
 
-가벼운 Windows용 RAW·JPEG 사진 편집기입니다. 무료이며 아직 시험판입니다.
+가벼운 Windows용 사진 편집기입니다. 무료이며 아직 시험판입니다.
 
 **[최신 버전 내려받기](https://github.com/minjun232/bitgyeol/releases/latest)** · 64비트 Windows 10, 11
 
