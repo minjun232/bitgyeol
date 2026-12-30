@@ -29,9 +29,9 @@
 1. 누구나 빛결을 무료로 쓸 수 있습니다. 개인 용도와 업무에 모두 쓸 수 있고, 빛결로 편집한 사진에 대해 어떤 권리도 주장하지 않습니다. 빛결의 저작권은 만든 사람에게 있으며, 허락 없이 빛결을 팔거나 다른 곳에 다시 올릴 수 없습니다. 다른 사람에게는 이 페이지를 알려 주세요. 이 조건은 함께 받은 버전에 적용하며, 이후 버전의 조건은 달라질 수 있습니다.
 2. 빛결은 시험판이며 있는 그대로 제공합니다. 동작을 보증하지 않으며, 법이 허용하는 범위에서 사용 중 생긴 손해를 책임지지 않습니다.
 3. 빛결은 Qt(LGPL 3.0)와 LibRaw(LGPL 2.1)를 별도의 DLL로 사용합니다. 이 DLL을 직접 고친 판으로 바꿔 쓸 수 있고, 그렇게 바꾼 라이브러리를 디버깅하려고 빛결을 역분석할 수 있습니다. 이 조건의 어떤 내용도 이를 막지 않습니다.
-4. 함께 들어 있는 라이브러리에는 1번이 아니라 각 라이브러리의 라이선스를 적용합니다.
+4. 함께 들어 있는 라이브러리와 AI 모델에는 1번이 아니라 각각의 라이선스를 적용합니다.
 5. 함께 들어 있는 Microsoft Visual C++ 런타임(`msvcp140*.dll`, `vcruntime140*.dll`)은 빛결을 실행하는 데만 쓰고, 고치거나 따로 나누어 줄 수 없습니다.
 
 ## 사용한 라이브러리
 
-Qt 6.12.1, LibRaw 0.22.3(보안 수정을 더함), LittleCMS, SQLite, zlib을 사용합니다. 라이선스 전문, Qt와 LibRaw의 소스, 바꿔 넣는 방법은 설치 폴더의 `THIRD_PARTY_LICENSES.md`, `licenses`, `source`에 있습니다.
+Qt 6.12.1, LibRaw 0.22.3(보안 수정을 더함), LittleCMS, SQLite, zlib을 사용합니다. AI 노이즈 감소는 Benoit Brummer(UCLouvain)의 [RawNIND](https://github.com/trougnouf/rawnind_jddc) 모델을 고쳐서 사용합니다([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)). 라이선스 전문, Qt와 LibRaw의 소스, 바꿔 넣는 방법은 설치 폴더의 `THIRD_PARTY_LICENSES.md`, `licenses`, `source`에 있습니다.
